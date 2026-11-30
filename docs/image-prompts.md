@@ -81,7 +81,7 @@
 
 ### 프롬프트
 
-> Sprite sheet of a jelly slime monster for a 2D mobile idle game.
+> Sprite sheet of a jelly slime monster for a 2D mobile game.
 >
 > The sprite sheet contains 8 frames arranged in a 4x2 grid (4 columns, 2 rows). Each frame is 256x256 pixels, so the total image size is 1024x512 pixels. Transparent background (PNG with alpha). Frames are evenly spaced with no gaps or overlap.
 >
@@ -107,7 +107,7 @@
 
 ### 프롬프트
 
-> Sprite sheet of an oversized mutant boar monster for a 2D mobile idle game.
+> Sprite sheet of an oversized mutant boar monster for a 2D mobile game.
 >
 > The sprite sheet contains 8 frames arranged in a 4x2 grid (4 columns, 2 rows). Each frame is 256x256 pixels, so the total image size is 1024x512 pixels. Transparent background (PNG with alpha). Frames are evenly spaced with no gaps or overlap.
 >
@@ -133,7 +133,7 @@
 
 ### 프롬프트
 
-> Sprite sheet of a grass knight monster for a 2D mobile idle game.
+> Sprite sheet of a grass knight monster for a 2D mobile game.
 >
 > The sprite sheet contains 8 frames arranged in a 4x2 grid (4 columns, 2 rows). Each frame is 256x256 pixels, so the total image size is 1024x512 pixels. Transparent background (PNG with alpha). Frames are evenly spaced with no gaps or overlap.
 >
@@ -161,7 +161,7 @@
 
 ### 프롬프트
 
-> Sprite sheet of a mushroom mage monster for a 2D mobile idle game.
+> Sprite sheet of a mushroom mage monster for a 2D mobile game.
 >
 > The sprite sheet contains 8 frames arranged in a 4x2 grid (4 columns, 2 rows). Each frame is 256x256 pixels, so the total image size is 1024x512 pixels. Transparent background (PNG with alpha). Frames are evenly spaced with no gaps or overlap.
 >
@@ -187,7 +187,7 @@
 
 ### 프롬프트
 
-> Sprite sheet of a crystal deer monster for a 2D mobile idle game.
+> Sprite sheet of a crystal deer monster for a 2D mobile game.
 >
 > The sprite sheet contains 8 frames arranged in a 4x2 grid (4 columns, 2 rows). Each frame is 256x256 pixels, so the total image size is 1024x512 pixels. Transparent background (PNG with alpha). Frames are evenly spaced with no gaps or overlap.
 >
@@ -225,7 +225,7 @@
 
 ### 프롬프트
 
-> Sprite sheet of a grass golem monster for a 2D mobile idle game.
+> Sprite sheet of a grass golem monster for a 2D mobile game.
 >
 > The sprite sheet contains 8 frames arranged in a 4x2 grid (4 columns, 2 rows). Each frame is 256x256 pixels, so the total image size is 1024x512 pixels. Transparent background (PNG with alpha). Frames are evenly spaced with no gaps or overlap.
 >
@@ -251,7 +251,7 @@
 
 ### 프롬프트
 
-> Sprite sheet of a smoke dragon monster for a 2D mobile idle game.
+> Sprite sheet of a smoke dragon monster for a 2D mobile game.
 >
 > The sprite sheet contains 8 frames arranged in a 4x2 grid (4 columns, 2 rows). Each frame is 256x256 pixels, so the total image size is 1024x512 pixels. Transparent background (PNG with alpha). Frames are evenly spaced with no gaps or overlap.
 >
@@ -302,7 +302,7 @@
 
 ### 프롬프트
 
-> 2D top-down cartoon sprite sheet for a mobile idle game. Small simple character (128x128 pixels per frame). Clean illustration with thick black outlines and flat coloring. Minimal detail — the character will appear very small in-game.
+> 2D top-down cartoon sprite sheet for a mobile game. Small simple character (128x128 pixels per frame). Clean illustration with thick black outlines and flat coloring. Minimal detail — the character will appear very small in-game.
 >
 > NOT pixel art. Smooth lines, simple flat colors, minimal shading.
 >
